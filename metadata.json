@@ -1,0 +1,6 @@
+{
+  "name": "ReelCraft AI",
+  "description": "An interactive Reel Idea Discovery Hub and Video Template Studio for creators, students, and small brands to discover short-form video ideas, customize shooting templates, and generate AI-powered scripts and shot lists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
